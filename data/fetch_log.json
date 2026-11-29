@@ -118,5 +118,10 @@
     "date": "2026-11-28",
     "count": 12270,
     "path": "data/fetched/2026-11-28.txt"
+  },
+  {
+    "date": "2026-11-29",
+    "count": 10565,
+    "path": "data/fetched/2026-11-29.txt"
   }
 ]
