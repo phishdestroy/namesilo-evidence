@@ -36,17 +36,17 @@ All of it is in the record. All of it makes this louder.<br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-02`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-03`
 
 <table align="center"><tr>
-<td align="center"><b>📦 Domains tracked</b><br/><strong>4,452,006</strong></td>
-<td align="center"><b>💰 Est. annual value</b><br/><strong>$35,215,261</strong></td>
+<td align="center"><b>📦 Domains tracked</b><br/><strong>4,448,462</strong></td>
+<td align="center"><b>💰 Est. annual value</b><br/><strong>$35,211,278</strong></td>
 </tr><tr>
 <td align="center"><b>📡 Deployed</b><br/><strong>73.9%</strong></td>
 <td align="center"><b>✅ IOC classified</b><br/><strong>204,934</strong> (122,152 HIGH)</td>
 </tr><tr>
-<td align="center"><b>⚡ Registered ≤7d</b><br/><strong>0.7%</strong></td>
-<td align="center"><b>🕵️ Serial regs</b><br/><strong>1,484</strong></td>
+<td align="center"><b>⚡ Registered ≤7d</b><br/><strong>0.6%</strong></td>
+<td align="center"><b>🕵️ Serial regs</b><br/><strong>1,478</strong></td>
 </tr></table>
 
 <details>
@@ -56,28 +56,28 @@ All of it is in the record. All of it makes this louder.<br/>
 
 | TLD | Count | Avg reg→expiry | Est. annual value |
 |:--|--:|--:|--:|
-| `.com` | 2,387,717 | 1,729d | $21,465,576 |
-| `.net` | 245,899 | 1,528d | $2,456,531 |
-| `.org` | 208,468 | 1,553d | $2,082,595 |
-| `.xyz` | 199,081 | 819d | $296,631 |
-| `.info` | 162,520 | 631d | $648,455 |
-| `.sbs` | 125,333 | 471d | $625,412 |
-| `.wiki` | 114,801 | 369d | $1,720,867 |
-| `.click` | 69,295 | 441d | $276,487 |
-| `.vip` | 68,541 | 698d | $342,020 |
-| `.cyou` | 52,861 | 406d | $52,332 |
+| `.com` | 2,390,099 | 1,728d | $21,486,990 |
+| `.net` | 244,887 | 1,535d | $2,446,421 |
+| `.org` | 207,342 | 1,562d | $2,071,347 |
+| `.xyz` | 199,498 | 819d | $297,252 |
+| `.info` | 162,636 | 633d | $648,918 |
+| `.sbs` | 122,346 | 465d | $610,507 |
+| `.wiki` | 115,589 | 369d | $1,732,679 |
+| `.click` | 69,686 | 444d | $278,047 |
+| `.vip` | 68,497 | 699d | $341,800 |
+| `.cyou` | 52,852 | 406d | $52,323 |
 
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████    932,554 (46.5%)
-DE  █████░░░░░░░░░░░░░    261,301 (13.0%)
-AU  ███░░░░░░░░░░░░░░░    199,929 (10.0%)
-SG  ██░░░░░░░░░░░░░░░░    128,775 (6.4%)
-HK  █░░░░░░░░░░░░░░░░░     82,393 (4.1%)
-NL  █░░░░░░░░░░░░░░░░░     61,815 (3.1%)
-CA  █░░░░░░░░░░░░░░░░░     57,244 (2.9%)
-SC  ░░░░░░░░░░░░░░░░░░     39,158 (2.0%)
+US  ██████████████████    931,252 (46.5%)
+DE  █████░░░░░░░░░░░░░    260,790 (13.0%)
+AU  ███░░░░░░░░░░░░░░░    202,028 (10.1%)
+SG  ██░░░░░░░░░░░░░░░░    126,543 (6.3%)
+HK  █░░░░░░░░░░░░░░░░░     81,954 (4.1%)
+NL  █░░░░░░░░░░░░░░░░░     62,292 (3.1%)
+CA  █░░░░░░░░░░░░░░░░░     57,383 (2.9%)
+SC  ░░░░░░░░░░░░░░░░░░     39,886 (2.0%)
 ```
 
 ### 📈 Registration Burst Days
@@ -85,14 +85,14 @@ SC  ░░░░░░░░░░░░░░░░░░     39,158 (2.0%)
 | Date | Domains | × Average |
 |:--|--:|--:|
 | `2026-06-30` | 15,977 | **41.2×** 🚨 |
-| `2026-06-09` | 14,923 | **38.4×** 🚨 |
-| `2026-05-20` | 14,689 | **37.8×** 🚨 |
-| `2026-07-01` | 14,529 | **37.4×** 🚨 |
+| `2026-06-09` | 14,923 | **38.5×** 🚨 |
+| `2026-05-20` | 14,689 | **37.9×** 🚨 |
+| `2026-07-01` | 14,529 | **37.5×** 🚨 |
 | `2026-05-21` | 14,345 | **37.0×** 🚨 |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`login (7,311)` &middot; `crypto (5,361)` &middot; `connect (4,665)` &middot; `official (4,521)` &middot; `trust (4,298)` &middot; `support (4,184)` &middot; `secure (3,923)` &middot; `farm (3,240)` &middot; `bridge (3,126)` &middot; `account (2,624)` &middot; `vault (2,337)` &middot; `update (2,288)` &middot; `claim (1,813)` &middot; `wallet (1,656)` &middot; `token (1,520)`
+`login (7,290)` &middot; `crypto (5,368)` &middot; `connect (4,664)` &middot; `official (4,521)` &middot; `trust (4,309)` &middot; `support (4,180)` &middot; `secure (3,915)` &middot; `farm (3,244)` &middot; `bridge (3,125)` &middot; `account (2,635)` &middot; `vault (2,329)` &middot; `update (2,277)` &middot; `claim (1,811)` &middot; `wallet (1,659)` &middot; `token (1,522)`
 
 ### 🕵️ Top Serial Registrants — 50 emails with ≥5 domains
 
@@ -101,21 +101,21 @@ SC  ░░░░░░░░░░░░░░░░░░     39,158 (2.0%)
 | 1 | `chi***@mail.com` | **11,992** |
 | 2 | `diz***@992fun.com` | **10,361** |
 | 3 | `diz***@ncao18.com` | **5,739** |
-| 4 | `fee***@istudiosg.com` | **3,942** |
-| 5 | `sup***@boardmentor.study` | **3,238** |
-| 6 | `ser***@atom.com` | **3,076** |
-| 7 | `gac***@gmail.com` | **3,050** |
+| 4 | `fee***@istudiosg.com` | **3,695** |
+| 5 | `sup***@boardmentor.study` | **3,276** |
+| 6 | `ser***@atom.com` | **3,075** |
+| 7 | `gac***@gmail.com` | **3,001** |
 | 8 | `992***@gmail.com` | **2,750** |
-| 9 | `sup***@trackingspaces.com` | **2,652** |
-| 10 | `ded***@gmail.com` | **2,583** |
+| 9 | `sup***@trackingspaces.com` | **2,631** |
+| 10 | `ded***@gmail.com` | **2,040** |
 
 ### 📥 Download Threat Intelligence
 
 | File | Format | Description |
 |:--|:--:|:--|
 | [`data/all.txt`](data/all.txt) | TXT | All tracked domains |
-| [`data/ioc/deployed_all.txt.gz`](data/ioc/deployed_all.txt.gz) | TXT.GZ | 3,290,873 domains with an IP (DNS resolves, per NetAPI) |
-| [`data/ioc/phantom_all.txt.gz`](data/ioc/phantom_all.txt.gz) | TXT.GZ | 1,161,133 domains without an IP (no DNS A record) |
+| [`data/ioc/deployed_all.txt.gz`](data/ioc/deployed_all.txt.gz) | TXT.GZ | 3,288,885 domains with an IP (DNS resolves, per NetAPI) |
+| [`data/ioc/phantom_all.txt.gz`](data/ioc/phantom_all.txt.gz) | TXT.GZ | 1,159,577 domains without an IP (no DNS A record) |
 | [`data/index.json`](data/index.json) | JSON | Full analytics snapshot |
 | [`data/ioc/serial_registrants.json`](data/ioc/serial_registrants.json) | JSON | Repeat registrants + their domains |
 | [`data/ioc/shared_ips.json`](data/ioc/shared_ips.json) | JSON | Shared hosting clusters |
