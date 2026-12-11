@@ -7,7 +7,7 @@ datasets stay intact. No credentials or build-time secrets are required.
 from pathlib import Path
 from bs4 import BeautifulSoup, Tag
 import json, re, shutil, hashlib, os
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import urljoin, urlsplit, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 UP = ROOT / 'upstream' / 'docs'
@@ -101,6 +101,24 @@ def dialogs():
 def footer():
  return '''<footer class="pd-source-footer"><div>Research, findings and source material: <a href="https://phishdestroy.github.io/namesilo-evidence/" target="_blank" rel="noopener">PhishDestroy</a>. Historical report figures retain their original dates; live analytics show the source fetch date.<br><a href="https://phishdestroy.io" target="_blank" rel="noopener">phishdestroy.io</a> &nbsp; · &nbsp; <a href="https://phishdestroy.eth.limo" target="_blank" rel="noopener">phishdestroy.eth.limo</a></div><div>TLP:CLEAR &nbsp; · &nbsp; <a href="LICENSE">MIT License</a> &nbsp; · &nbsp; 2026</div></footer>'''
 
+def on_site(path):
+ """True when the published site serves this path itself (a file inside docs/)."""
+ path=unquote(path)
+ for root in (UP,OUT):
+  target=(root/path).resolve()
+  if target.is_relative_to(root.resolve()) and target.exists():return True
+ return False
+
+def repo_url(path):
+ """GitHub URL for a repository file the source page links outside docs/, e.g. ../case/X.md."""
+ repo=OUT.parent.resolve();src=CONFIG['source_repository'];branch=CONFIG['source_branch']
+ for base in (OUT,repo):
+  target=(base/unquote(path)).resolve()
+  if target!=repo and target.is_relative_to(repo) and target.is_file():
+   rel=target.relative_to(repo).as_posix()
+   return (f'https://github.com/{src}/blob/{branch}/' if rel.endswith('.md') else f'https://raw.githubusercontent.com/{src}/{branch}/')+rel
+ return None
+
 def prepare(s, name):
  s.body['class']=['pd-workspace'];s.body['data-page']=name
  for h in s.find_all(['h1','h2','h3']):
@@ -108,17 +126,18 @@ def prepare(s, name):
  for a in s.find_all('a',href=True):
   if a['href'].startswith('ioc/'):a['href']=BASE+a['href']
   href=a['href'];parsed=urlsplit(href)
-  if parsed.path and not parsed.scheme and not parsed.netloc and not (UP/parsed.path).exists():
+  if parsed.path and not parsed.scheme and not parsed.netloc and not on_site(parsed.path):
    original_files={'THE-LIES.md':'case/THE-LIES.md','PROOFS.md':'PROOFS.md','PRESSURE.md':'case/PRESSURE.md','CONNECTION.md':'case/CONNECTION.md'}
    if parsed.path in original_files:a['href']='https://github.com/phishdestroy/namesilo-evidence/blob/main/'+original_files[parsed.path]
+   elif repo_url(parsed.path):a['href']=repo_url(parsed.path)
    else:a['href']=urljoin(BASE+name+'.html',href)
    a['target']='_blank';a['data-original-reference']='true'
   if a.get('target')=='_blank':a['rel']='noopener noreferrer'
  for img in s.find_all('img'):
   if not img.get('alt'):img['alt']=''
   src=img.get('src','');parsed=urlsplit(src)
-  if parsed.path and not parsed.scheme and not parsed.netloc and not (UP/parsed.path).exists():
-   img['src']=urljoin(BASE+name+'.html',src);img['data-original-attachment']='true'
+  if parsed.path and not parsed.scheme and not parsed.netloc and not on_site(parsed.path):
+   img['src']=repo_url(parsed.path) or urljoin(BASE+name+'.html',src);img['data-original-attachment']='true'
  for e in s.find_all(['input','select']):
   if not e.get('aria-label'):e['aria-label']=e.get('placeholder') or {'catF':'Filter by category'}.get(e.get('id'),'Filter investigation data')
  # Keep source attribution while using accurate metadata for this new workspace.
