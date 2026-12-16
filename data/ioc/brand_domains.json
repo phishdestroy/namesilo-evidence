@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "keywords": {
     "login": [
       "0123winlogin.com",
@@ -394,7 +394,6 @@
       "bitcryptomarket.com",
       "bitfundcrypto.com",
       "bitmine-crypto.org",
-      "bitrookscrypto.com",
       "bitsocryptos.com",
       "bitsocryptos.net",
       "bitsofcrypto.com",
@@ -403,7 +402,8 @@
       "bk-crypto.com",
       "bkcryptocoach.com",
       "blockchainandcryptotalk.com",
-      "blockchaincryptoinvestment.com"
+      "blockchaincryptoinvestment.com",
+      "blockcryptotrade.com"
     ],
     "connect": [
       "0-connectmtb.online",
@@ -889,7 +889,6 @@
       "agentlabtrust.pro",
       "agriculturallandtrusts.com",
       "agroindustrialtrust.com",
-      "agtrustsaca.com",
       "ahatrust.com",
       "ahatrust.org",
       "ahdalltrust.club",
@@ -941,6 +940,7 @@
       "alltrustgame.com",
       "alltrustplc.com",
       "alltrustpremiier.com",
+      "alltrusts.com",
       "allyonogamestrust.com",
       "allytrustcapital.com",
       "alpendtrust.pro",
@@ -1476,6 +1476,7 @@
       "agriculturalfarmtractor.com",
       "agrifarmcapitalsolutions.com",
       "agrifreshfarms.com",
+      "agrobloomfarms.com",
       "agrococoafarm.online",
       "agrofarm.trade",
       "agrofarming.com",
@@ -1581,6 +1582,7 @@
       "aurafarming.wiki",
       "australianfarm.com",
       "autofarmsgroup.com",
+      "autumnhousefarm.com",
       "autumnsgatefarm.com",
       "avantfarme.com",
       "avianafarm.com",
@@ -1613,9 +1615,7 @@
       "ballerina-farm.one",
       "ballerinafarm.cam",
       "ballerinafarm.one",
-      "ballerinafarm.vip",
-      "ballerinafarma.com",
-      "ballerinafarms.one"
+      "ballerinafarm.vip"
     ],
     "bridge": [
       "1041thebridge.com",
@@ -1923,6 +1923,7 @@
       "account-eplus-save.help",
       "account-eplus-support.help",
       "account-eplus-time.help",
+      "account-eplus-update-jp.help",
       "account-eplus.help",
       "account-esignd0cuments-oauth-auth-response-type-code-scope.icu",
       "account-esp.com",
@@ -2018,8 +2019,7 @@
       "account-secure-check.xyz",
       "account-secure-flix.com",
       "account-securecheck.help",
-      "account-securelink.com",
-      "account-secureverlfication.sbs"
+      "account-securelink.com"
     ],
     "vault": [
       "0chainvault.live",
@@ -2252,6 +2252,7 @@
       "aaveupdate.help",
       "ableupdate.com",
       "accessupdateappsadobe.info",
+      "account-eplus-update-jp.help",
       "account-updatea.xyz",
       "account-updateb.xyz",
       "account-updatec.xyz",
@@ -2368,6 +2369,7 @@
       "axgtupdate.info",
       "axiomupdate.info",
       "aztecupdate.info",
+      "bajaupdate.com",
       "bangkalankuupdate.com",
       "banglaliveupdate.com",
       "banxupdate.info",
@@ -2421,9 +2423,7 @@
       "boboupdates.info",
       "bollyupdates.com",
       "bonanza-update.help",
-      "boostexpireupdateversion.autos",
-      "bopupdate.info",
-      "boredupdate.info"
+      "boostexpireupdateversion.autos"
     ],
     "claim": [
       "123insuranceclaim.com",
@@ -3192,7 +3192,6 @@
       "breadtoken.vip",
       "brektoken.xyz",
       "bremptoken.xyz",
-      "bristoken.sbs",
       "brotoken.best",
       "bstoken.com",
       "bubltoken.xyz",
@@ -3231,7 +3230,8 @@
       "chatgpttoken.com",
       "cheap-token.one",
       "cheaptoken.pro",
-      "checker-giggletoken.com"
+      "checker-giggletoken.com",
+      "checker-minutesnetworktoken.app"
     ],
     "ledger": [
       "1802012-ledger.com",
