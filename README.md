@@ -1,6 +1,8 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/phishdestroy/namesilo-evidence/main/docs/assets/banner.gif" width="100%"/>
+<img src="https://raw.githubusercontent.com/phishdestroy/namesilo-evidence/main/docs/assets/banner.gif" width="100%" alt="NameSilo registrar abuse investigation banner — PhishDestroy"/>
 </div>
+
+# NameSilo Registrar Abuse Investigation (IANA #1479)
 
 <!--
 NameSilo, LLC (IANA #1479) — Registrar Abuse Investigation
@@ -15,7 +17,7 @@ a ten-year fraud under active protection, and a documented pattern of suppressin
 the researchers who exposed it.<br/>
 Every takedown. Every lawyer. Every deleted tweet.<br/>
 All of it is in the record. All of it makes this louder.<br/>
-<b>PhishDestroy is a Hydra. You already pulled the first head.</b><br/>
+<b>PhishDestroy is a Hydra. You have already cut off the first head.</b><br/>
 <b>Pedigreeless Russian dogs can write reviews about themselves and buy articles about themselves in the third person.</b>
 </p>
 
@@ -27,7 +29,7 @@ All of it is in the record. All of it makes this louder.<br/>
     <br/>
 <b>It is quite baffling that the 'fastest-growing registrar in the world' appears entirely unaware of Section 3.18 of the ICANN Registrar Accreditation Agreement (RAA) and its explicit requirements.
     There is no need to lie. Previously, you claimed to have conducted an investigation and inexplicably offered to help clear VirusTotal detections for the operator. Now you are either distorting the facts, or you have finally realized that managing malware detections is entirely outside your jurisdiction.
-    Either way, you are missing the point. I assure you, I fully understand the legal rights of users and the strict obligations of registrars. A service provider like NameSilo is obligated to take actionable steps against abuse—not to shield perpetrators, ignore reports, or mislead the public.
+    Either way, you are missing the point. I assure you, I fully understand the legal rights of users and the strict obligations of registrars. A service provider like NameSilo is obligated to take actionable steps against abuse — not to shield perpetrators, ignore reports, or mislead the public.
     This is not 2018, and this is no longer just an appeal to ICANN. Based on the factual evidence, I am now calling upon US law enforcement and regulatory authorities to investigate the individuals involved here, as the facts indicate direct complicity in organizing scams and other illicit activities within the United States.</b>
   </p>
 </details>
@@ -152,7 +154,7 @@ GB  ░░░░░░░░░░░░░░░░░░     28,825 (1.4%)
 </div>
 
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 
 <p align="center"><sub><b>NAMESILO / INVESTIGATION INDEX</b></sub></p>
@@ -190,7 +192,7 @@ This investigation is part of a series documenting ICANN-accredited registrars t
 | # | Registrar | IANA | Zone | Confirmed Malicious | Russian Connection | Investigation |
 |--|--|--|--|--|--|--|
 | 1 | **NICENIC INTERNATIONAL GROUP** | #3765 | 403,909 | **82,575 (44.0% of alive)** | 🇷🇺 #2 hosting country (8.5%) | [nicenic-evidence](https://github.com/phishdestroy/nicenic-evidence) · [Live Report](https://phishdestroy.github.io/nicenic-evidence/) |
-| 2 | **Trustname.com / Fewmoretaps ÖÜ** | #4318 | 18,719 | **3,292 HIGH (35.4% of alive)** | 🇷🇺 Russian-operated, Estonian shell | [trustname-evidence](https://github.com/phishdestroy/trustname-evidence) · [Live Report](https://phishdestroy.github.io/trustname-evidence/) |
+| 2 | **Trustname.com / Fewmoretaps OÜ** | #4318 | 18,719 | **3,292 HIGH (35.4% of alive)** | 🇷🇺 Russian-operated, Estonian shell | [trustname-evidence](https://github.com/phishdestroy/trustname-evidence) · [Live Report](https://phishdestroy.github.io/trustname-evidence/) |
 | 3 | **NameSilo, LLC** *(this)* | #1479 | 5,408,575 (Oct 2026) | **122,152 HIGH (2.26% of zone)** | 🇷🇺 Russian team members, suppression campaign | [namesilo-evidence](https://github.com/phishdestroy/namesilo-evidence) · [Live Report](https://phishdestroy.github.io/namesilo-evidence/) |
 
 </details>
@@ -203,7 +205,7 @@ This investigation is part of a series documenting ICANN-accredited registrars t
 
 ### Russian Presence — The Team Behind the "American" Registrar
 
-NameSilo LLC is registered in Phoenix, Arizona. NameSilo Technologies Corp is listed on the [Canadian Securities Exchange (CSE: URL)](https://thecse.com/listings/namesilo-technologies-corp/). But the **actual engineering team is a Russian/CIS outsourcing operation** spread across Russia, Belarus, Ukraine, Serbia, Argentina, and Latvia. At least **13+ Russian-speaking employees** have been identified in the current and recent team:
+NameSilo LLC is registered in Phoenix, Arizona. NameSilo Technologies Corp is listed on the [Canadian Securities Exchange (CSE: URL)](https://thecse.com/listings/namesilo-technologies-corp/). But the **actual engineering team is a Russian/CIS outsourcing operation** spread across Russia, Belarus, Ukraine, Serbia, Argentina, and Latvia. At least **13 Russian-speaking employees** have been identified in the current and recent team:
 
 | Person | Role | Location | Previous Employment |
 |--|--|--|--|
@@ -229,7 +231,7 @@ NameSilo's **PrivacyGuardian** privacy-shield service covers hundreds of thousan
 ### Documented Obstruction
 
 - **Offered to clear VirusTotal detections** for xmrwallet[.]com operator instead of suspending the domain — direct operational assistance to an active fraud campaign.
-- **Blacklisted researchers** who filed abuse reports, cutting off future reporting channels.
+- **Blocklisted researchers** who filed abuse reports, cutting off future reporting channels.
 - **Suppressed media coverage** — coordinated deletion of tweets, articles, and references documenting NameSilo’s complicity.
 - **108,000 pages deindexed from Bing** in a documented suppression campaign targeting coverage of this investigation.
 - Abuse reports with full evidence packages — wallet addresses, victim transaction hashes, phishing kit source, live domain screenshots — **met with inaction or active interference.**
@@ -310,7 +312,7 @@ Used X Gold Checkmark live-support access to lock the research account after our
 
 Claimed to have hired an investigator to identify and expose individual researchers by name.
 
-*Documented. Researchers unidentified. Investigation continued.*
+*Documented. Researchers remain unidentified. Investigation continued.*
 
 </td>
 <td>
@@ -387,7 +389,7 @@ Every deletion attempt is itself evidence. Every threat goes into the dossier. E
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -398,9 +400,9 @@ Every deletion attempt is itself evidence. Every threat goes into the dossier. E
 
 ## What Happened
 
-**NameSilo, LLC (IANA #1479)** — US-based, ICANN-accredited registrar whose parent, NameSilo Technologies Corp., is listed on the CSE (URL) — publicly defended **xmrwallet[.]com**, a Monero wallet drainer operating continuously since ~2016, with estimated victim losses of **$10–20M**.
+**NameSilo, LLC (IANA #1479)** — a US-based, ICANN-accredited registrar whose parent, NameSilo Technologies Corp., is listed on the CSE (URL) — publicly defended **xmrwallet[.]com**, a Monero wallet drainer operating continuously since ~2016, with estimated victim losses of **$10–20M**.
 
-PhishDestroy submitted 20+ delivery-receipted abuse reports over three years. NameSilo took no action. On **March 13, 2026**, their official corporate account published a statement calling the operator "the victim," denying all reports ever arrived, and committing in writing to helping him **remove his VirusTotal detections**. Three other registrars (PDR, WebNic, NICENIC) reviewed the same evidence and suspended the domain within days. NameSilo wrote a press release for him.
+PhishDestroy submitted 20+ delivery-receipted abuse reports over three years. NameSilo took no action. On **March 13, 2026**, their official corporate account published a statement calling the operator "the victim," denying that any reports had arrived, and committing in writing to helping him **remove his VirusTotal detections**. Three other registrars (PDR, WebNic, NiceNIC) reviewed the same evidence and suspended the domain within days. NameSilo wrote a press release for him.
 
 When we proved every sentence false using the operator's own emails, NameSilo used X Gold Checkmark live-support access to lock the @Phish_Destroy research account. X's automated review cleared it in writing on April 15, 2026. The lock is still in place.
 
@@ -416,7 +418,7 @@ When we proved every sentence false using the operator's own emails, NameSilo us
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -448,7 +450,7 @@ When we proved every sentence false using the operator's own emails, NameSilo us
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -479,9 +481,9 @@ When we proved every sentence false using the operator's own emails, NameSilo us
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -515,7 +517,7 @@ This research documents objectively verifiable facts: domain registration patter
 
 NameSilo, LLC is an ICANN-accredited registrar operating under contractual obligations to the global internet community. Publication of factual evidence of contractual non-compliance is not defamation — it is the function ICANN's transparency requirements were built to serve.
 
-If NameSilo disputes any finding: submit documented evidence via [phishdestroy.io](https://phishdestroy.io). Findings supported by evidence will be corrected in a timestamped update.
+If NameSilo disputes any finding: submit documented evidence via [phishdestroy.io](https://phishdestroy.io). Findings shown by evidence to be wrong will be corrected in a timestamped update.
 
 | | |
 |---|---|
@@ -619,7 +621,7 @@ cd namesilo-evidence/evidence && sha256sum -c ../EVIDENCE_HASHES.txt
 
 > Live report: [https://phishdestroy.github.io/namesilo-evidence](https://phishdestroy.github.io/namesilo-evidence)
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
