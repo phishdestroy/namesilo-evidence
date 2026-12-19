@@ -38,7 +38,7 @@ All of it is in the record. All of it makes this louder.<br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-18`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-19`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,520,214</strong></td>
@@ -47,7 +47,7 @@ All of it is in the record. All of it makes this louder.<br/>
 <td align="center"><b>📡 Deployed</b><br/><strong>73.4%</strong></td>
 <td align="center"><b>✅ IOC classified</b><br/><strong>204,934</strong> (122,152 HIGH)</td>
 </tr><tr>
-<td align="center"><b>⚡ Registered ≤7d</b><br/><strong>0.7%</strong></td>
+<td align="center"><b>⚡ Registered ≤7d</b><br/><strong>0.5%</strong></td>
 <td align="center"><b>🕵️ Serial regs</b><br/><strong>1,439</strong></td>
 </tr></table>
 
