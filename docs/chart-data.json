@@ -69153,7 +69153,7 @@
   ],
   "total_new_all_time": 6924611,
   "total_domains": 4550247,
-  "new_since_last_fetch": 36553,
+  "new_since_last_fetch": 0,
   "fetch_log": [
     {
       "date": "2026-11-01",
@@ -69726,7 +69726,7 @@
   },
   "unranked_pct": 99.9,
   "ranked_count": 5986,
-  "correlation_count": 3379,
+  "correlation_count": 3381,
   "correlation_pct": 0.1,
   "last_updated": "2026-12-19",
   "latest_reg": "2026-12-18"
