@@ -69231,7 +69231,7 @@
   ],
   "total_new_all_time": 7581518,
   "total_domains": 5020148,
-  "new_since_last_fetch": 63713,
+  "new_since_last_fetch": 0,
   "fetch_log": [
     {
       "date": "2026-11-01",
@@ -69752,12 +69752,12 @@
   },
   "catch_age_buckets": {
     "same_day": 0,
-    "within_week": 48915,
-    "within_month": 185450,
-    "older": 4785783
+    "within_week": 40772,
+    "within_month": 183836,
+    "older": 4795540
   },
-  "avg_catch_age_days": 991,
-  "fresh_pct": 1.0,
+  "avg_catch_age_days": 992,
+  "fresh_pct": 0.8,
   "burst_days": [
     {
       "date": "2026-01-13",
@@ -69869,8 +69869,8 @@
   },
   "unranked_pct": 99.9,
   "ranked_count": 6010,
-  "correlation_count": 3248,
+  "correlation_count": 3250,
   "correlation_pct": 0.1,
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "latest_reg": "2026-12-31"
 }
